@@ -1,3 +1,5 @@
+![Harbor Breeze Ceiling Fan](https://www.lowes.com/brands/HarborBreeze/images/hb_mspot4.jpg)
+
 # Harbor Breeze Ceiling Fan Guide
 My Harbor Breeze ceiling fan starts squeaking as I turn it on, what should I do? or When I turn on my Harbor Breeze ceiling fan, the light fixtures also spin with the motor, How can I resolve the problem? Find answers here.
 
