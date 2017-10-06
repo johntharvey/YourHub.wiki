@@ -23,3 +23,5 @@ Click here to read more house fans: [power house fans](http://www.powerhousefan.
 **harbor breeze light kitHarbor Breeze Light Kits** – Adding lights to your ceiling fans makes your room more appealing and illuminated. These lights are expendable and need to be replaced on regular basis.
  
 **Downrods **– With the help of Harbor Breeze Downrods, you can adjust the height of your fans according to the height of the walls in your room. You can also get these Downrods in different sizes and finishes that match with your home decor. 
+
+Ceiling Fans Guide: [http://www.powerhousefan.com/ceiling-fans-buying-guides/](http://www.powerhousefan.com/ceiling-fans-buying-guides/)
